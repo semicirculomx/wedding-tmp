@@ -1,0 +1,29 @@
+.masonry-grid {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-left: -16px;
+  width: auto;
+}
+
+.masonry-grid__column {
+  padding-left: 16px;
+  background-clip: padding-box;
+}
+
+.masonry-grid__column > li {
+  background: grey;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+  .masonry-grid {
+    margin-left: -32px;
+  }
+  .masonry-grid__column {
+    padding-left: 32px;
+  }
+  .masonry-grid__column > li {
+    margin-bottom: 32px;
+  }
+}

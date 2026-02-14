@@ -1,0 +1,224 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+      display: none;
+  }
+
+ /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+      -ms-overflow-style: none;  /* IE and Edge */
+      scrollbar-width: none;  /* Firefox */
+  }
+
+  /* Default grid */
+  .grid-full {
+    @apply grid grid-cols-6 gap-4 tablet:grid-cols-12 tablet:gap-8 desktop:gap-16;
+  }
+
+  .pt-navbar {
+    @apply pt-[56px] tablet:pt-[72px];
+  }
+
+  .mt-navbar {
+    @apply mt-[56px] tablet:mt-[72px];
+  }
+
+  .py-section {
+    @apply py-16 tablet:py-28;
+  }
+
+  .mt-section {
+    @apply mt-16 tablet:mt-28;
+  }
+
+  .pb-section {
+    @apply pb-16 tablet:pb-28;
+  }
+
+  .h-section {
+    @apply h-[calc(100svh_-_56px)] tablet:h-[calc(100svh_-_72px)];
+  }
+
+  .overlay {
+    @apply bg-gradient-to-t from-primary/40 to-base-light/0;
+  }
+
+  body {
+    @apply text-primary;
+  }
+
+  p + p {
+    @apply mt-4;
+  }
+
+  .font-caption {
+    @apply text-caption uppercase;
+
+    font-stretch: expanded;
+  }
+
+  /* fix container horizontal padding */
+  .container {
+    @apply px-8 tablet:px-12 desktop:px-16;
+  }
+}
+
+/* Links */
+a {
+  text-decoration: none;
+}
+
+/* Reset */
+body {
+  margin: 0;
+  font-family: 'Area', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Fonts */
+@font-face {
+  font-family: 'Area';
+  src: url('/fonts/area/Area-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Area';
+  src: url('/fonts/area/Area-Semibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Area';
+  src: url('/fonts/area/Area-MediumExtended.otf') format('opentype');
+  font-weight: 500;
+  font-stretch: expanded;
+}
+
+@font-face {
+  font-family: 'Area';
+  src: url('/fonts/area/Area-BoldExtended.otf') format('opentype');
+  font-weight: 700;
+  font-stretch: expanded;
+}
+
+@font-face {
+  font-family: 'Editorial New';
+  src: url('/fonts/editorial-new/PPEditorialNew-Ultralight.otf') format('opentype');
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Editorial New';
+  src: url('/fonts/editorial-new/PPEditorialNew-UltralightItalic.otf') format('opentype');
+  font-style: italic;
+}
+
+
+/* Markdown */
+article {
+  @apply text-primary;
+}
+
+article > *:first-child {
+  @apply pt-0;
+}
+
+article h1 {
+  @apply font-display text-display-l pt-16;
+}
+
+article h2 {
+  @apply font-display text-display-m pt-16;
+}
+
+article h3 {
+  @apply font-display text-display-s pt-12;
+}
+
+article h4 {
+  @apply font-display text-display-xs pt-12;
+}
+
+article h5 {
+  @apply font-display text-display-2xs pt-8;
+}
+
+article p {
+  @apply font-body text-body-m pt-6 text-primary/80;
+}
+
+article p + p {
+  @apply font-body text-body-m pt-4 text-primary/80;
+}
+
+article img {
+  @apply w-full rounded;
+}
+
+article blockquote p {
+  @apply font-display text-display-2xs text-primary pl-8 italic;
+}
+
+article ol {
+  @apply list-decimal;
+}
+
+article ul {
+  @apply list-disc;
+}
+
+article ul,
+article ol {
+  @apply  list-inside font-body text-body-m text-primary/80;
+}
+
+article ol li,
+article ul li {
+  @apply pt-4;
+}
+
+article a {
+  @apply underline;
+}
+
+article table {
+  @apply w-full mt-8;
+}
+
+article table,
+article th,
+article td {
+  @apply border border-primary/20 border-collapse;
+}
+
+article th,
+article td {
+  @apply p-2;
+}
+
+article th {
+  @apply text-body-m;
+}
+
+article td {
+  @apply text-primary/80 text-body-s;
+}
+
+article hr {
+  @apply my-16 border-t border-primary/20;
+}
+
+/* Collapse */
+.ReactCollapse--collapse {
+  transition: height 300ms;
+}

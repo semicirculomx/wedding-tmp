@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "name": "Carlos Cepeda",
+      "email": "carlos@cepeda.me",
+      "username": "cepeda",
+      "password": {
+        "value": "tobechanged",
+        "passwordChangeRequired": true
+      }
+    }
+  ]
+}
